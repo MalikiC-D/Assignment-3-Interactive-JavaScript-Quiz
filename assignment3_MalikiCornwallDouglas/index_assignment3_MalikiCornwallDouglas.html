@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interactive JavaScript Quiz</title>
+  <link rel="stylesheet" href="style_assignment3_MalikiCornwallDouglas.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Authentication Panel -->
+    <section id="authPanel" class="card auth-card">
+      <h1 class="title">JavaScript Quiz Login</h1>
+      <p class="subtitle">
+        Enter the quiz password to begin. This simulates a simple “fake”
+        authentication system using JavaScript variables.
+      </p>
+      <div class="field-group">
+        <label for="passwordInput">Quiz Password</label>
+        <input
+          type="password"
+          id="passwordInput"
+          placeholder="Enter password"
+        />
+      </div>
+      <button id="startBtn" class="btn primary" onclick="startQuiz()">
+        Start Quiz
+      </button>
+      <p id="authMessage" class="message"></p>
+    </section>
+
+    <!-- Quiz Panel -->
+    <section id="quizPanel" class="card quiz-card hidden">
+      <header class="quiz-header">
+        <div>
+          <h2 class="quiz-title">JavaScript Fundamentals Quiz</h2>
+          <p class="quiz-subtitle">
+            Answer each question and get instant feedback. Your final score
+            will be shown at the end.
+          </p>
+        </div>
+        <div class="score-badge">
+          <span>Score:</span>
+          <span id="scoreDisplay">0</span>
+        </div>
+      </header>
+
+      <!-- Progress bar + question counter -->
+      <div class="progress-wrapper">
+        <div class="progress-top">
+          <span id="questionCounter">Question 1 of 3</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <!-- Question text -->
+      <div id="questionContainer" class="question-container">
+        <!-- Filled by JavaScript -->
+      </div>
+
+      <!-- Answer options -->
+      <div id="optionsContainer" class="options-container">
+        <!-- Filled by JavaScript -->
+      </div>
+
+      <!-- Feedback + navigation -->
+      <div class="bottom-row">
+        <p id="feedback" class="feedback"></p>
+        <button
+          id="nextBtn"
+          class="btn secondary hidden"
+          onclick="nextQuestion()"
+        >
+          Next Question
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script_assignment3_MalikiCornwallDouglas.js"></script>
+</body>
+</html>
